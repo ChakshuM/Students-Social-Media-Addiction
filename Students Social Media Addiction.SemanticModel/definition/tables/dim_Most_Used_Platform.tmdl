@@ -1,0 +1,39 @@
+table dim_Most_Used_Platform
+	lineageTag: 8136c94b-17f1-4a24-a238-18de34e3954b
+
+	column Most_Used_Platform
+		dataType: string
+		lineageTag: cf783962-4f78-4cd8-bd9b-5ce2bbbf351b
+		summarizeBy: none
+		sourceColumn: Most_Used_Platform
+
+		annotation SummarizationSetBy = Automatic
+
+	column Most_Used_Platform_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: fa59c6c6-a85a-4f62-95d9-8676683ee5e6
+		summarizeBy: none
+		sourceColumn: Most_Used_Platform_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_Most_Used_Platform = m
+		mode: import
+		queryGroup: 'Social Media'
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Chakshu\Humber College\Class Notes\Semester 4\Communication & Visualization - BIA-5400-0LB\Group Project\Students Social Media Addiction.csv"),[Delimiter=",", Columns=10, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Student_ID", Int64.Type}, {"Age", Int64.Type}, {"Gender", type text}, {"Academic_Level", type text}, {"Country", type text}, {"Avg_Daily_Usage_Hours", type number}, {"Most_Used_Platform", type text}, {"Affects_Academic_Performance", type text}, {"Sleep_Hours_Per_Night", type number}, {"Mental_Health_Score", Int64.Type}}),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Changed Type",{"Most_Used_Platform"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns"),
+				    #"Added Conditional Column" = Table.AddColumn(#"Removed Duplicates", "Most_Used_Platform_ID", each if [Most_Used_Platform] = "Facebook" then 1 else if [Most_Used_Platform] = "Instagram" then 2 else if [Most_Used_Platform] = "KakaoTalk" then 3 else if [Most_Used_Platform] = "LINE" then 4 else if [Most_Used_Platform] = "LinkedIn" then 5 else if [Most_Used_Platform] = "Snapchat" then 6 else if [Most_Used_Platform] = "TikTok" then 7 else if [Most_Used_Platform] = "Twitter" then 8 else if [Most_Used_Platform] = "VKontakte" then 9 else if [Most_Used_Platform] = "WeChat" then 10 else if [Most_Used_Platform] = "WhatsApp" then 11 else if [Most_Used_Platform] = "YouTube" then 12 else null),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Conditional Column",{{"Most_Used_Platform_ID", Int64.Type}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

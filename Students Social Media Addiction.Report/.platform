@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Students Social Media Addiction"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6c558224-2c6d-40e9-902f-f388b3d1680e"
+  }
+}

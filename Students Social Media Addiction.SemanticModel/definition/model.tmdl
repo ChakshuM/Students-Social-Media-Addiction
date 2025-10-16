@@ -1,0 +1,29 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+/// Social Media
+queryGroup 'Social Media'
+
+	annotation PBI_QueryGroupOrder = 0
+
+annotation PBI_QueryOrder = ["fact_StudentsSocialMediaAddiction","dim_Gender","dim_Academic_Level","dim_Most_Used_Platform","dim_Affects_Academic_Performance"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.145.1105.0 (25.07)+decbc46fce458c5b8d5109d6f32a743f2ac949c8
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table dim_Academic_Level
+ref table dim_Most_Used_Platform
+ref table dim_Affects_Academic_Performance
+ref table fact_StudentsSocialMediaAddiction
+ref table dim_Gender
+
+ref cultureInfo en-US
+

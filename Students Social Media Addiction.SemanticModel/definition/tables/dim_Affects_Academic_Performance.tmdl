@@ -1,0 +1,39 @@
+table dim_Affects_Academic_Performance
+	lineageTag: 3f08d4ec-1d31-454b-b70b-086b4dd2c2f4
+
+	column Affects_Academic_Performance
+		dataType: string
+		lineageTag: 915dabab-98dc-4d72-be9a-7af79d8855b0
+		summarizeBy: none
+		sourceColumn: Affects_Academic_Performance
+
+		annotation SummarizationSetBy = Automatic
+
+	column Affects_Academic_Performance_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 287d031d-736a-4e6d-8326-dc9fb29c8c18
+		summarizeBy: none
+		sourceColumn: Affects_Academic_Performance_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_Affects_Academic_Performance = m
+		mode: import
+		queryGroup: 'Social Media'
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Chakshu\Humber College\Class Notes\Semester 4\Communication & Visualization - BIA-5400-0LB\Group Project\Students Social Media Addiction.csv"),[Delimiter=",", Columns=10, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Student_ID", Int64.Type}, {"Age", Int64.Type}, {"Gender", type text}, {"Academic_Level", type text}, {"Country", type text}, {"Avg_Daily_Usage_Hours", type number}, {"Most_Used_Platform", type text}, {"Affects_Academic_Performance", type text}, {"Sleep_Hours_Per_Night", type number}, {"Mental_Health_Score", Int64.Type}}),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Changed Type",{"Affects_Academic_Performance"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns"),
+				    #"Added Conditional Column" = Table.AddColumn(#"Removed Duplicates", "Affects_Academic_Performance_ID", each if [Affects_Academic_Performance] = "No" then 1 else 2),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Conditional Column",{{"Affects_Academic_Performance_ID", Int64.Type}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

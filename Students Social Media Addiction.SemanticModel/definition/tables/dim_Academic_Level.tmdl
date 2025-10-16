@@ -1,0 +1,39 @@
+table dim_Academic_Level
+	lineageTag: 4c1b35d3-4fe7-4a34-b567-c9205291339a
+
+	column Academic_Level
+		dataType: string
+		lineageTag: 1974b63a-fcda-4203-95e7-3e34cacd1c21
+		summarizeBy: none
+		sourceColumn: Academic_Level
+
+		annotation SummarizationSetBy = Automatic
+
+	column Academic_Level_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 541077ce-dcc0-4755-a9a2-4bf3aba1ce2d
+		summarizeBy: none
+		sourceColumn: Academic_Level_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_Academic_Level = m
+		mode: import
+		queryGroup: 'Social Media'
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Chakshu\Humber College\Class Notes\Semester 4\Communication & Visualization - BIA-5400-0LB\Group Project\Students Social Media Addiction.csv"),[Delimiter=",", Columns=10, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Student_ID", Int64.Type}, {"Age", Int64.Type}, {"Gender", type text}, {"Academic_Level", type text}, {"Country", type text}, {"Avg_Daily_Usage_Hours", type number}, {"Most_Used_Platform", type text}, {"Affects_Academic_Performance", type text}, {"Sleep_Hours_Per_Night", type number}, {"Mental_Health_Score", Int64.Type}}),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Changed Type",{"Academic_Level"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns"),
+				    #"Added Conditional Column" = Table.AddColumn(#"Removed Duplicates", "Academic_Level_ID", each if [Academic_Level] = "Graduate" then 1 else if [Academic_Level] = "High School" then 2 else if [Academic_Level] = "Undergraduate" then 3 else null),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Conditional Column",{{"Academic_Level_ID", Int64.Type}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

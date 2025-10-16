@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 526.66878733396243,
+            "y": 214.40609828021809
+          },
+          "nodeIndex": "dim_Gender",
+          "nodeLineageTag": "f08b5293-0949-472d-80a0-37d4939a436f",
+          "size": {
+            "height": 158,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 263.66878733396243,
+            "y": 22.406098280218089
+          },
+          "nodeIndex": "fact_StudentsSocialMediaAddiction",
+          "nodeLineageTag": "d5746a58-3208-4b58-978e-5365df8f1692",
+          "size": {
+            "height": 394,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 238.81219656043618
+          },
+          "nodeIndex": "dim_Academic_Level",
+          "nodeLineageTag": "4c1b35d3-4fe7-4a34-b567-c9205291339a",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 527.99998474121094,
+            "y": 0
+          },
+          "nodeIndex": "dim_Most_Used_Platform",
+          "nodeLineageTag": "8136c94b-17f1-4a24-a238-18de34e3954b",
+          "size": {
+            "height": 178,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "dim_Affects_Academic_Performance",
+          "nodeLineageTag": "3f08d4ec-1d31-454b-b70b-086b4dd2c2f4",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 97.794117647058826,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

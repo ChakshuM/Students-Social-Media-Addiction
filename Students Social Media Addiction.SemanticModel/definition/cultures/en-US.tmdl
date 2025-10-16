@@ -1,0 +1,4823 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "dim_academic_level": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Academic_Level"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim academic level": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_Academic_Level": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dim academic quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "dim academic threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "dim academic amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim academic grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim academic point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim academic rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dim academic tier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "dim_academic_level.academic_level": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Academic_Level",
+			          "ConceptualProperty": "Academic_Level"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "academic level": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Academic_Level": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic quantity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "academic threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "academic amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "academic grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "academic point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "academic rank": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "academic tier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "dim_academic_level.academic_level_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Academic_Level",
+			          "ConceptualProperty": "Academic_Level_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "academic level ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "Academic_Level_ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "level ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic level identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic level identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic level identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "level identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "level identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "level identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "academic level credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "level credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "dim_most_used_platform": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Most_Used_Platform"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim most used platform": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_Most_Used_Platform": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "dim most used podium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "dim most used dais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "dim most used stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "dim most used stand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "dim most used policy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "dim most used proposal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "dim most used manifesto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "dim most used program": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "dim_most_used_platform.most_used_platform": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Most_Used_Platform",
+			          "ConceptualProperty": "Most_Used_Platform"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "most used platform": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Most_Used_Platform": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "most used podium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "most used dais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "most used stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "most used stand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "most used policy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "most used proposal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "most used manifesto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "most used program": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "Platform": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_most_used_platform.most_used_platform_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Most_Used_Platform",
+			          "ConceptualProperty": "Most_Used_Platform_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "most used platform ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Most_Used_Platform_ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "most used platform identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "most used platform identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "most used platform identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "most used platform credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "dim_affects_academic_performance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Affects_Academic_Performance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim affects academic performance": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim affect academic performance": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "dim_Affects_Academic_Performance": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dim affect academic presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "dim affect academic recital": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "dim affect academic enactment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "academic presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic recital": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic enactment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim affect academic act": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "dim affect academic routine": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "dim affect academic concert": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "dim affect academic show": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "dim_affects_academic_performance.affects_academic_performance": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Affects_Academic_Performance",
+			          "ConceptualProperty": "Affects_Academic_Performance"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "affects academic performance": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "affect academic performance": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Affects_Academic_Performance": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "affect academic presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "affect academic recital": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "affect academic enactment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "academic presentation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic recital": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "academic enactment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "affect academic act": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "affect academic routine": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "affect academic concert": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "affect academic show": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "Affected Performance": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_affects_academic_performance.affects_academic_performance_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Affects_Academic_Performance",
+			          "ConceptualProperty": "Affects_Academic_Performance_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "affects academic performance ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "affect academic performance ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "Affects_Academic_Performance_ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "performance ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic performance ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "affect academic performance identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "affect academic performance identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "affect academic performance identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "academic performance identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic performance identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic performance identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "performance identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "performance identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "performance identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "fact_students_social_media_addiction": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact students social media addiction": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fact student social media addiction": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "fact_StudentsSocialMediaAddiction": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "addiction": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "media addiction": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "social media addiction": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "students social media addiction": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "student social media addiction": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        },
+			        {
+			          "fact student social media compulsion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "fact student social media dependence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "fact student social media obsession": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "fact student social media infatuation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "student social media compulsion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "student social media dependence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "student social media obsession": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "student social media infatuation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "social media compulsion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "social media dependence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.student_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Student_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "student ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Student_ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "student": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "student identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "student credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "scholar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pupil": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolboy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolgirl": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "schoolchild": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "learner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.age": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Age"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "age": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "oldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "phase": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.gender_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "GenderID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "gender ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "GenderID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "gender identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "gender identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "gender identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "gender credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sexuality id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "sex id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.academic_level_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Academic_Level_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "academic level ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Academic_Level_ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "level": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "level ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic level identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic level identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic level identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "level identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "level identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "level identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "academic level credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "threshold": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "level credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "grade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.country": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Country"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "country": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.avg_daily_usage_hour": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Avg_Daily_Usage_Hours"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg daily usage hour": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Avg_Daily_Usage_Hours": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "average daily usage hour": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "avg daily usage period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "avg daily usage era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "avg daily usage epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "avg daily usage age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.most_used_platform_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Most_Used_Platform_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "most used platform ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Most_Used_Platform_ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "most used platform identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "most used platform identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "most used platform identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "most used platform credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.affects_academic_performance_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Affects_Academic_Performance_ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "affects academic performance ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "affect academic performance ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Affects_Academic_Performance_ID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic performance": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "performance ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "academic performance ID": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "affect academic performance identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "affect academic performance identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "affect academic performance identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "academic performance identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic performance identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "academic performance identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "performance identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "performance identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "performance identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.sleep_hour_per_night": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Sleep_Hours_Per_Night"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sleep hour per night": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Sleep_Hours_Per_Night": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "sleep hour": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "sleep period per night": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "sleep era per night": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "sleep epoch per night": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "sleep period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "sleep era": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "sleep epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "sleep age per night": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "sleep age": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.mental_health_score": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Mental_Health_Score"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mental health score": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Mental_Health_Score": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "score": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "health score": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "mental health notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "mental health slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "mental health groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "mental health nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "mental health cut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "mental health mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "health notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "health slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "health groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "health nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.continent": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Continent"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "continent": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "landmass": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "landform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "land": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "island": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "mainland": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.entity_5_hour_usage": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "< 5 HOUR USAGE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "< 5 hour usage": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "< 5 hour tradition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "< 5 hour procedure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "< 5 hour convention": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "< 5 hour norm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "< 5 hour practice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "< 5 hour custom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "< 5 hour habit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "< 5 hour treatment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "< 5 hour manipulation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "< 5 hour handling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.entity_5_hour_usage1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "> 5 HOUR USAGE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "> 5 hour usage": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "> 5 hour tradition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "> 5 hour procedure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "> 5 hour convention": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "> 5 hour norm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "> 5 hour practice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "> 5 hour custom": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "> 5 hour habit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        },
+			        {
+			          "> 5 hour treatment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "> 5 hour manipulation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "> 5 hour handling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.female_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Female Count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "female count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "female amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.least_used_platform": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Least_Used_Platform"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "least used platform": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Least_Used_Platform": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "least used podium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "least used dais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "least used stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "least used stand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "least used policy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "least used proposal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "least used manifesto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "least used program": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.male_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Male Count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "male count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "male amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.most_used_platform": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Most_Used_Platform"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "most used platform": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Most_Used_Platform": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "most used podium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "most used dais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "most used stage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "most used stand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "most used policy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "most used proposal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "most used manifesto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "most used program": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.top_10_country_usage": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Top10_Country_Usage"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top 10 country usage": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Top10_Country_Usage": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "usage": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "country usage": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "10 country usage": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "top 10 nation usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "top 10 location usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "10 nation usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "10 location usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "nation usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "location usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "best 10 country usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "first 10 country usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "leading 10 country usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "maximum 10 country usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "dim_gender": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Gender"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim gender": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_Gender": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "dim sexuality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "dim sex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_gender.gender": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Gender",
+			          "ConceptualProperty": "Gender"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gender": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sexuality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "sex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "dim_gender.gender_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_Gender",
+			          "ConceptualProperty": "GenderID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gender ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "GenderID": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "gender identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "gender identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "gender identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "gender credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "sexuality id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "sex id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.age_category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "AgeCategory"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "age category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AgeCategory": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "category": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "age classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "age class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "age group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "age type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "age grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "age kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "Age": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.impacted_sleep_by_platform_and_continent": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "% Impacted Sleep by Platform and Continent"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% impacted sleep by platform and continent": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "% impacted sleep by platform": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "% impacted sleep by platform continent": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "percentage impacted sleep by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "pct impacted sleep by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "% impacted siesta by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "% impacted slumber by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "% impacted nap by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "% impacted snooze by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "% impacted doze by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "% impacted catnap by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        },
+			        {
+			          "% impacted kip by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.heavy_users_by_platform_and_continent": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "% Heavy Users by Platform and Continent"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% heavy users by platform and continent": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "% heavy users by platform": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "% heavy users by platform continent": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "percentage heavy user by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "pct heavy user by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "% heavy operator by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "% heavy worker by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "% heavy employer by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "% heavy manipulator by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "% heavy handler by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "% heavy manager by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "% heavy consumer by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        },
+			        {
+			          "% heavy customer by platform": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.494
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.demographic_KPI": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Demographic KPI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "demographic KPI": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "KPI": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction.male_demographic_KPI": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_StudentsSocialMediaAddiction",
+			          "ConceptualProperty": "Male Demographic KPI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "male demographic KPI": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fact_students_social_media_addiction_has_dim_academic_level": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "dim_academic_level": {
+			          "Target": {
+			            "Entity": "dim_academic_level"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "dim_academic_level"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_dim_academic_levels"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_academic_level"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_academic_levels_have_fact_students_social_media_addictions"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_male_demographic_KPI": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.male_demographic_KPI": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.male_demographic_KPI"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.male_demographic_KPI"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_male_demographic_KPI"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_demographic_KPI": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.demographic_KPI": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.demographic_KPI"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.demographic_KPI"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_demographic_KPI"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_heavy_users_by_platform_and_continent": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.heavy_users_by_platform_and_continent": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.heavy_users_by_platform_and_continent"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.heavy_users_by_platform_and_continent"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have__heavy_users_by_platform_and_continent"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_impacted_sleep_by_platform_and_continent": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.impacted_sleep_by_platform_and_continent": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.impacted_sleep_by_platform_and_continent"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.impacted_sleep_by_platform_and_continent"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have__impacted_sleep_by_platform_and_continent"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_age_category": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.age_category": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.age_category"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.age_category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_age_categories"
+			        }
+			      ]
+			    },
+			    "dim_gender_has_gender_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Gender"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_gender": {
+			          "Target": {
+			            "Entity": "dim_gender"
+			          }
+			        },
+			        "dim_gender.gender_ID": {
+			          "Target": {
+			            "Entity": "dim_gender.gender_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_gender"
+			            },
+			            "Object": {
+			              "Role": "dim_gender.gender_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_genders_have_gender_ID"
+			        }
+			      ]
+			    },
+			    "dim_gender_has_gender": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Gender"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_gender": {
+			          "Target": {
+			            "Entity": "dim_gender"
+			          }
+			        },
+			        "dim_gender.gender": {
+			          "Target": {
+			            "Entity": "dim_gender.gender"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_gender"
+			            },
+			            "Object": {
+			              "Role": "dim_gender.gender"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_genders_have_genders"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_top_10_country_usage": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.top_10_country_usage": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.top_10_country_usage"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.top_10_country_usage"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_top_10_country_usage"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_most_used_platform": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.most_used_platform": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.most_used_platform"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.most_used_platform"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_most_used_platform"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_male_count": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.male_count": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.male_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.male_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_male_count"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_least_used_platform": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.least_used_platform": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.least_used_platform"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.least_used_platform"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_least_used_platform"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_female_count": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.female_count": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.female_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.female_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_female_count"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_entity_5_hour_usage1": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.entity_5_hour_usage1": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.entity_5_hour_usage1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.entity_5_hour_usage1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have__5_hour_usage"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_entity_5_hour_usage": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.entity_5_hour_usage": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.entity_5_hour_usage"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.entity_5_hour_usage"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have__5_hour_usage1"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_continent": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.continent": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.continent"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.continent"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_continents"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_mental_health_score": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.mental_health_score": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.mental_health_score"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.mental_health_score"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_mental_health_scores"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_sleep_hour_per_night": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.sleep_hour_per_night": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.sleep_hour_per_night"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.sleep_hour_per_night"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_sleep_hour_per_night"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_avg_daily_usage_hour": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.avg_daily_usage_hour": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.avg_daily_usage_hour"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.avg_daily_usage_hour"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_avg_daily_usage_hours"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_country": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.country": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.country"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.country"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_countries"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_age": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.age": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.age"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.age"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_ages"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Adjectives": [
+			              {
+			                "old": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "young": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "fact_students_social_media_addiction.age"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "age_indicates_how_old_fact_students_social_media_addictions_are"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_student_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.student_ID": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.student_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.student_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_student_ID"
+			        }
+			      ]
+			    },
+			    "dim_affects_academic_performance_has_affects_academic_performance_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Affects_Academic_Performance"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_affects_academic_performance": {
+			          "Target": {
+			            "Entity": "dim_affects_academic_performance"
+			          }
+			        },
+			        "dim_affects_academic_performance.affects_academic_performance_ID": {
+			          "Target": {
+			            "Entity": "dim_affects_academic_performance.affects_academic_performance_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_affects_academic_performance"
+			            },
+			            "Object": {
+			              "Role": "dim_affects_academic_performance.affects_academic_performance_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_affects_academic_performances_have_affects_academic_performance_ID"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "dim_affects_academic_performance"
+			            },
+			            "Name": {
+			              "Role": "dim_affects_academic_performance.affects_academic_performance_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "affects_academic_performance_ID_are_names_IDs_of_dim_affects_academic_performances"
+			        }
+			      ]
+			    },
+			    "dim_affects_academic_performance_has_affects_academic_performance": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Affects_Academic_Performance"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_affects_academic_performance": {
+			          "Target": {
+			            "Entity": "dim_affects_academic_performance"
+			          }
+			        },
+			        "dim_affects_academic_performance.affects_academic_performance": {
+			          "Target": {
+			            "Entity": "dim_affects_academic_performance.affects_academic_performance"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_affects_academic_performance"
+			            },
+			            "Object": {
+			              "Role": "dim_affects_academic_performance.affects_academic_performance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_affects_academic_performances_have_affects_academic_performances"
+			        }
+			      ]
+			    },
+			    "dim_most_used_platform_has_most_used_platform_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Most_Used_Platform"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_most_used_platform": {
+			          "Target": {
+			            "Entity": "dim_most_used_platform"
+			          }
+			        },
+			        "dim_most_used_platform.most_used_platform_ID": {
+			          "Target": {
+			            "Entity": "dim_most_used_platform.most_used_platform_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_most_used_platform"
+			            },
+			            "Object": {
+			              "Role": "dim_most_used_platform.most_used_platform_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_most_used_platforms_have_most_used_platform_ID"
+			        }
+			      ]
+			    },
+			    "dim_most_used_platform_has_most_used_platform": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Most_Used_Platform"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_most_used_platform": {
+			          "Target": {
+			            "Entity": "dim_most_used_platform"
+			          }
+			        },
+			        "dim_most_used_platform.most_used_platform": {
+			          "Target": {
+			            "Entity": "dim_most_used_platform.most_used_platform"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_most_used_platform"
+			            },
+			            "Object": {
+			              "Role": "dim_most_used_platform.most_used_platform"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_most_used_platforms_have_most_used_platforms"
+			        }
+			      ]
+			    },
+			    "dim_academic_level_has_academic_level_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Academic_Level"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_academic_level": {
+			          "Target": {
+			            "Entity": "dim_academic_level"
+			          }
+			        },
+			        "dim_academic_level.academic_level_ID": {
+			          "Target": {
+			            "Entity": "dim_academic_level.academic_level_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_academic_level"
+			            },
+			            "Object": {
+			              "Role": "dim_academic_level.academic_level_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_academic_levels_have_academic_level_ID"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "dim_academic_level"
+			            },
+			            "Name": {
+			              "Role": "dim_academic_level.academic_level_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "academic_level_ID_are_names_IDs_of_dim_academic_levels"
+			        }
+			      ]
+			    },
+			    "dim_academic_level_has_academic_level": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_Academic_Level"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_academic_level": {
+			          "Target": {
+			            "Entity": "dim_academic_level"
+			          }
+			        },
+			        "dim_academic_level.academic_level": {
+			          "Target": {
+			            "Entity": "dim_academic_level.academic_level"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_academic_level"
+			            },
+			            "Object": {
+			              "Role": "dim_academic_level.academic_level"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_academic_levels_have_academic_levels"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_in_continent": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.continent": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.continent"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "fact_students_social_media_addiction.continent"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.continent"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_are_in_continents"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_in_country": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "fact_students_social_media_addiction.country": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction.country"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "fact_students_social_media_addiction.country"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction.country"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_are_in_countries"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_dim_most_used_platform": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "dim_most_used_platform": {
+			          "Target": {
+			            "Entity": "dim_most_used_platform"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "dim_most_used_platform"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_dim_most_used_platforms"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_most_used_platform"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_most_used_platforms_have_fact_students_social_media_addictions"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_dim_affects_academic_performance": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "dim_affects_academic_performance": {
+			          "Target": {
+			            "Entity": "dim_affects_academic_performance"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "dim_affects_academic_performance"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_dim_affects_academic_performances"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_affects_academic_performance"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_affects_academic_performances_have_fact_students_social_media_addictions"
+			        }
+			      ]
+			    },
+			    "fact_students_social_media_addiction_has_dim_gender": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_StudentsSocialMediaAddiction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_students_social_media_addiction": {
+			          "Target": {
+			            "Entity": "fact_students_social_media_addiction"
+			          }
+			        },
+			        "dim_gender": {
+			          "Target": {
+			            "Entity": "dim_gender"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_students_social_media_addiction"
+			            },
+			            "Object": {
+			              "Role": "dim_gender"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_students_social_media_addictions_have_dim_genders"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_gender"
+			            },
+			            "Object": {
+			              "Role": "fact_students_social_media_addiction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_genders_have_fact_students_social_media_addictions"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

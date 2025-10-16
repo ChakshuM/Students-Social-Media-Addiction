@@ -1,0 +1,16 @@
+relationship AutoDetected_69f88fdd-f510-4c4e-b8d0-e0d0bb108233
+	fromColumn: fact_StudentsSocialMediaAddiction.Academic_Level_ID
+	toColumn: dim_Academic_Level.Academic_Level_ID
+
+relationship AutoDetected_45fbc449-8522-483b-a8c1-27259544262b
+	fromColumn: fact_StudentsSocialMediaAddiction.Most_Used_Platform_ID
+	toColumn: dim_Most_Used_Platform.Most_Used_Platform_ID
+
+relationship AutoDetected_e7600c10-0019-4a9d-ae19-a7d5e7625ff0
+	fromColumn: fact_StudentsSocialMediaAddiction.Affects_Academic_Performance_ID
+	toColumn: dim_Affects_Academic_Performance.Affects_Academic_Performance_ID
+
+relationship AutoDetected_9c99de6b-54b9-49ff-a7c1-313e941a2738
+	fromColumn: fact_StudentsSocialMediaAddiction.GenderID
+	toColumn: dim_Gender.GenderID
+

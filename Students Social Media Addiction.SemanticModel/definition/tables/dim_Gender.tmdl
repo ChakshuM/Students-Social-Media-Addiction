@@ -1,0 +1,44 @@
+table dim_Gender
+	lineageTag: f08b5293-0949-472d-80a0-37d4939a436f
+
+	column Gender
+		dataType: string
+		lineageTag: 39518aa3-29df-4653-b69b-c2bfbab98e27
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column GenderID
+		dataType: int64
+		formatString: 0
+		lineageTag: 646e3fae-13d4-477b-a83c-d0d05867947b
+		summarizeBy: none
+		sourceColumn: GenderID
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_Gender = m
+		mode: import
+		queryGroup: 'Social Media'
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Chakshu\Humber College\Class Notes\Semester 4\Communication & Visualization - BIA-5400-0LB\Group Project\Students Social Media Addiction.csv"),[Delimiter=",", Columns=10, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Student_ID", Int64.Type}, {"Age", Int64.Type}, {"Gender", type text}, {"Academic_Level", type text}, {"Country", type text}, {"Avg_Daily_Usage_Hours", type number}, {"Most_Used_Platform", type text}, {"Affects_Academic_Performance", type text}, {"Sleep_Hours_Per_Night", type number}, {"Mental_Health_Score", Int64.Type}}),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Changed Type",{"Gender"}),
+				    #"Removed Duplicates" = Table.Distinct(#"Removed Other Columns"),
+				    #"Duplicated Column" = Table.DuplicateColumn(#"Removed Duplicates", "Gender", "Gender - Copy"),
+				    #"Renamed Columns" = Table.RenameColumns(#"Duplicated Column",{{"Gender - Copy", "GenderID"}}),
+				    #"Replaced Value" = Table.ReplaceValue(#"Renamed Columns","Female","1",Replacer.ReplaceText,{"GenderID"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","Male","2",Replacer.ReplaceText,{"GenderID"}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Replaced Value1",{"GenderID"}),
+				    #"Added Conditional Column" = Table.AddColumn(#"Removed Columns", "GenderID", each if [Gender] = "Female" then 1 else 2),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Conditional Column",{{"GenderID", Int64.Type}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

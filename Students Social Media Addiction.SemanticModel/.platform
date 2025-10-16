@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Students Social Media Addiction"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "240d7744-0943-4f91-9853-fdb40c32a8dc"
+  }
+}

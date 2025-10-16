@@ -1,0 +1,511 @@
+table fact_StudentsSocialMediaAddiction
+	lineageTag: d5746a58-3208-4b58-978e-5365df8f1692
+
+	measure '< 5 HOUR USAGE' =
+			DIVIDE(
+			    CALCULATE(
+			        COUNTROWS(fact_StudentsSocialMediaAddiction),
+			        fact_StudentsSocialMediaAddiction[Avg_Daily_Usage_Hours] < 5.0
+			    ),
+			    COUNTROWS(fact_StudentsSocialMediaAddiction),
+			    0
+			)
+		formatString: 0%;-0%;0%
+		lineageTag: f02554f0-92b7-4a11-acde-f2b0728b9779
+
+	measure '> 5 HOUR USAGE' =
+			DIVIDE(
+			    CALCULATE(
+			        COUNTROWS(fact_StudentsSocialMediaAddiction),
+			        fact_StudentsSocialMediaAddiction[Avg_Daily_Usage_Hours] >= 5.0
+			    ),
+			    COUNTROWS(fact_StudentsSocialMediaAddiction),
+			    0
+			)
+		formatString: 0%;-0%;0%
+		lineageTag: d77f470a-949a-44d8-97e0-c6b598f58a1b
+
+	measure 'Female Count' =
+			
+			CALCULATE(
+			    COUNTROWS(fact_StudentsSocialMediaAddiction),
+			    dim_Gender[Gender] = "Female"
+			)
+		formatString: 0
+		lineageTag: 873719c3-4a0a-4a9a-bafb-14830eb2136b
+
+	measure Least_Used_Platform =
+			
+			VAR PlatformCount =
+			    ADDCOLUMNS(
+			        SUMMARIZE(
+			            dim_Most_Used_Platform,
+			            dim_Most_Used_Platform[Most_Used_Platform]
+			        ),
+			        "UserCount",
+			            CALCULATE(
+			                COUNTROWS(fact_StudentsSocialMediaAddiction)
+			            )
+			    )
+			VAR BottomPlatform =
+			    TOPN(
+			        1,
+			        PlatformCount,
+			        [UserCount],
+			        ASC
+			    )
+			RETURN
+			MAXX(BottomPlatform, dim_Most_Used_Platform[Most_Used_Platform])
+		lineageTag: 967c9843-8e0a-4cb6-9948-a359ef2fdfa7
+
+	measure 'Male Count' =
+			
+			CALCULATE(
+			    COUNTROWS(fact_StudentsSocialMediaAddiction),
+			    dim_Gender[Gender] = "Male"
+			)
+		formatString: 0
+		lineageTag: 1c4c6386-0c64-4d7d-8455-98735f94b44f
+
+	measure Most_Used_Platform =
+			
+			VAR PlatformCount =
+			    ADDCOLUMNS(
+			        SUMMARIZE(
+			            dim_Most_Used_Platform,
+			            dim_Most_Used_Platform[Most_Used_Platform]
+			        ),
+			        "UserCount",
+			            CALCULATE(
+			                COUNTROWS(fact_StudentsSocialMediaAddiction)
+			            )
+			    )
+			VAR TopPlatform =
+			    TOPN(
+			        1,
+			        PlatformCount,
+			        [UserCount],
+			        DESC
+			    )
+			RETURN
+			MAXX(TopPlatform, dim_Most_Used_Platform[Most_Used_Platform])
+		lineageTag: e21d315a-786d-46dd-a78f-fbf55bd55461
+
+	measure Top10_Country_Usage = ```
+			
+			VAR CountryUsage =
+			    ADDCOLUMNS(
+			        SUMMARIZE(
+			            fact_StudentsSocialMediaAddiction,
+			            fact_StudentsSocialMediaAddiction[Country]
+			        ),
+			        "UserCount",
+			            CALCULATE(
+			                COUNTROWS(fact_StudentsSocialMediaAddiction)
+			            )
+			    )
+			VAR Top10Table =
+			    TOPN(
+			        10,
+			        CountryUsage,
+			        [UserCount],
+			        DESC
+			    )
+			RETURN
+			IF(
+			    MAX(fact_StudentsSocialMediaAddiction[Country]) 
+			        IN SELECTCOLUMNS(Top10Table, "Country", fact_StudentsSocialMediaAddiction[Country]),
+			    CALCULATE(COUNTROWS(fact_StudentsSocialMediaAddiction))
+			)
+			```
+		formatString: 0
+		lineageTag: 266bb2bd-28a7-4a23-9c11-a56adfaa68d6
+
+	measure '% Impacted Sleep by Platform and Continent' =
+			
+			VAR TotalStudents =
+			    CALCULATE(
+			        COUNTROWS(fact_StudentsSocialMediaAddiction),
+			        VALUES(fact_StudentsSocialMediaAddiction[Continent]),
+			        VALUES(dim_Most_Used_Platform[Most_Used_Platform])
+			    )
+			VAR ImpactedStudents =
+			    CALCULATE(
+			        COUNTROWS(fact_StudentsSocialMediaAddiction),
+			        fact_StudentsSocialMediaAddiction[Sleep_Hours_Per_Night] < 6,
+			        VALUES(fact_StudentsSocialMediaAddiction[Continent]),
+			        VALUES(dim_Most_Used_Platform[Most_Used_Platform])
+			    )
+			RETURN
+			IF(
+			    TotalStudents > 0,
+			    DIVIDE(ImpactedStudents, TotalStudents, 0),
+			    0
+			)
+			//COALESCE(DIVIDE(ImpactedStudents, TotalStudents, 0), 0) --- incase you want to showcase 0%
+		formatString: 0%;-0%;0%
+		lineageTag: 0209fb48-361d-4b7d-8cf1-aad51327a433
+
+	measure '% Heavy Users by Platform and Continent' =
+			
+			VAR TotalStudents =
+			    CALCULATE(
+			        COUNTROWS(fact_StudentsSocialMediaAddiction),
+			        VALUES(fact_StudentsSocialMediaAddiction[Continent])
+			    )
+			VAR HeavyUsers =
+			    CALCULATE(
+			        COUNTROWS(fact_StudentsSocialMediaAddiction),
+			        fact_StudentsSocialMediaAddiction[Avg_Daily_Usage_Hours] > 6,
+			        VALUES(fact_StudentsSocialMediaAddiction[Continent])
+			    )
+			RETURN
+			IF(
+			    TotalStudents > 0,
+			    DIVIDE(HeavyUsers, TotalStudents, 0),
+			    0
+			)
+			//COALESCE(DIVIDE(HeavyUsers, TotalStudents, 0), 0) --- incase you want to showcase 0%
+		formatString: 0%;-0%;0%
+		lineageTag: a931a200-05a8-4451-937a-609a11c6e62c
+
+	measure 'Demographic KPI' = ```
+			
+			VAR TotalStudents = COUNTROWS(fact_StudentsSocialMediaAddiction) 
+			VAR FemaleStudents = 
+			CALCULATE(
+			    COUNTROWS(fact_StudentsSocialMediaAddiction),
+			    dim_Gender[Gender] = "Female"
+			)
+			RETURN
+			IF(
+			    TotalStudents > 0,
+			    DIVIDE(FemaleStudents, TotalStudents, 0),
+			    0
+			)
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: ef7eb0c9-887b-4369-a128-34a631294eb4
+
+	measure 'Male Demographic KPI' = ```
+			
+			VAR TotalStudents = COUNTROWS(fact_StudentsSocialMediaAddiction) 
+			VAR MaleStudents = 
+			CALCULATE(
+			    COUNTROWS(fact_StudentsSocialMediaAddiction),
+			    dim_Gender[Gender] = "Male"
+			)
+			RETURN
+			IF(
+			    TotalStudents > 0,
+			    DIVIDE(MaleStudents, TotalStudents, 0),
+			    0
+			)
+			```
+		lineageTag: 82164ae1-19da-4b2f-9db4-f9d527bbd94b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure ContinentColor =
+			
+			SWITCH(
+			    SELECTEDVALUE(fact_StudentsSocialMediaAddiction[Continent]),
+			    "Asia", "#1f77b4",
+			    "Europe", "#ff7f0e",
+			    "North America", "#2ca02c",
+			    "South America", "#d62728",
+			    "Africa", "#9467bd",
+			    "Oceania", "#8c564b",
+			    "#7f7f7f"  -- default gray
+			)
+		lineageTag: 7bae868c-3b9b-4828-9fa5-f77811cf3c00
+
+	column Student_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 103a5eb8-3954-4844-8456-ff37bd148788
+		summarizeBy: count
+		sourceColumn: Student_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: int64
+		formatString: 0
+		lineageTag: 25bf5a6c-e433-49f7-9339-fe2ff07aa771
+		summarizeBy: sum
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column GenderID
+		dataType: int64
+		formatString: 0
+		lineageTag: 63429e21-3351-4b95-9e05-0f419f229911
+		summarizeBy: none
+		sourceColumn: GenderID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Academic_Level_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: a02551d5-f1dd-4342-ab58-da4b56454ac9
+		summarizeBy: none
+		sourceColumn: Academic_Level_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: c8045b0e-57b7-4a23-9538-53d1212a8072
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"fact_StudentsSocialMediaAddiction","TableItemName":"Continent","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column Avg_Daily_Usage_Hours
+		dataType: double
+		formatString: 0.00
+		lineageTag: f2ccb545-ebdd-42da-bf7a-e39fac55de68
+		summarizeBy: sum
+		sourceColumn: Avg_Daily_Usage_Hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column Most_Used_Platform_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: d08ef2b0-656b-4fc6-941f-26978006b470
+		summarizeBy: none
+		sourceColumn: Most_Used_Platform_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Affects_Academic_Performance_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: fa62cb86-94ce-4f6f-a1f3-01df4f5885ad
+		summarizeBy: none
+		sourceColumn: Affects_Academic_Performance_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sleep_Hours_Per_Night
+		dataType: double
+		lineageTag: 58fdf301-ce98-4cb9-9665-32dc03b281c0
+		summarizeBy: sum
+		sourceColumn: Sleep_Hours_Per_Night
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Mental_Health_Score
+		dataType: int64
+		formatString: 0
+		lineageTag: 0e07e1d8-a6fe-410d-a977-569b1c0ab039
+		summarizeBy: sum
+		sourceColumn: Mental_Health_Score
+
+		annotation SummarizationSetBy = Automatic
+
+	column Continent =
+			SWITCH(
+				TRUE,
+				ISBLANK('fact_StudentsSocialMediaAddiction'[Country]),
+				"(Blank)",
+				'fact_StudentsSocialMediaAddiction'[Country] IN {"Egypt",
+					"Ghana",
+					"Kenya",
+					"Morocco",
+					"Nigeria",
+					"South Africa"},
+				"Africa",
+				'fact_StudentsSocialMediaAddiction'[Country] IN {"Afghanistan",
+					"Armenia",
+					"Azerbaijan",
+					"Bahrain",
+					"Bangladesh",
+					"Bhutan",
+					"China",
+					"Georgia",
+					"Hong Kong",
+					"India",
+					"Indonesia",
+					"Iraq",
+					"Israel",
+					"Japan",
+					"Jordan",
+					"Kazakhstan",
+					"Kuwait",
+					"Kyrgyzstan",
+					"Lebanon",
+					"Malaysia",
+					"Maldives",
+					"Nepal",
+					"Oman",
+					"Pakistan",
+					"Philippines",
+					"Qatar",
+					"Russia",
+					"Singapore",
+					"South Korea",
+					"Sri Lanka",
+					"Syria",
+					"Taiwan",
+					"Tajikistan",
+					"Thailand",
+					"UAE",
+					"Uzbekistan",
+					"Vietnam",
+					"Yemen"},
+				"Asia",
+				'fact_StudentsSocialMediaAddiction'[Country] IN {"Albania",
+					"Andorra",
+					"Austria",
+					"Belarus",
+					"Belgium",
+					"Bosnia",
+					"Bulgaria",
+					"Croatia",
+					"Cyprus",
+					"Czech Republic",
+					"Denmark",
+					"Estonia",
+					"Finland",
+					"France",
+					"Germany",
+					"Greece",
+					"Hungary",
+					"Iceland",
+					"Ireland",
+					"Italy",
+					"Kosovo",
+					"Latvia",
+					"Liechtenstein",
+					"Lithuania",
+					"Luxembourg",
+					"Malta",
+					"Moldova",
+					"Monaco",
+					"Montenegro",
+					"Netherlands",
+					"North Macedonia",
+					"Norway",
+					"Poland",
+					"Portugal",
+					"Romania",
+					"San Marino",
+					"Serbia",
+					"Slovakia",
+					"Slovenia",
+					"Spain",
+					"Sweden",
+					"Switzerland",
+					"Turkiye",
+					"UK",
+					"Ukraine",
+					"Vatican City"},
+				"Europe",
+				'fact_StudentsSocialMediaAddiction'[Country] IN {"Bahamas",
+					"Canada",
+					"Costa Rica",
+					"Jamaica",
+					"Mexico",
+					"Panama",
+					"Trinidad",
+					"USA"},
+				"North America",
+				'fact_StudentsSocialMediaAddiction'[Country] IN {"Australia",
+					"New Zealand"},
+				"Oceania",
+				'fact_StudentsSocialMediaAddiction'[Country] IN {"Argentina",
+					"Bolivia",
+					"Brazil",
+					"Chile",
+					"Colombia",
+					"Ecuador",
+					"Paraguay",
+					"Peru",
+					"Uruguay",
+					"Venezuela"},
+				"South America",
+				'fact_StudentsSocialMediaAddiction'[Country]
+			)
+		lineageTag: 7c7b8643-1453-496d-84fe-959b565bea18
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "fact_StudentsSocialMediaAddiction"
+				          }
+				        },
+				        "Property": "Country"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"f","Entity":"fact_StudentsSocialMediaAddiction"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"f"}},"Property":"Country"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"Africa","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"f"}},"Property":"Country"}}],"Values":[[{"Literal":{"Value":"'Egypt'"}}],[{"Literal":{"Value":"'Ghana'"}}],[{"Literal":{"Value":"'Kenya'"}}],[{"Literal":{"Value":"'Morocco'"}}],[{"Literal":{"Value":"'Nigeria'"}}],[{"Literal":{"Value":"'South Africa'"}}]]}}},{"DisplayName":"Asia","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"f"}},"Property":"Country"}}],"Values":[[{"Literal":{"Value":"'Afghanistan'"}}],[{"Literal":{"Value":"'Armenia'"}}],[{"Literal":{"Value":"'Azerbaijan'"}}],[{"Literal":{"Value":"'Bahrain'"}}],[{"Literal":{"Value":"'Bangladesh'"}}],[{"Literal":{"Value":"'Bhutan'"}}],[{"Literal":{"Value":"'China'"}}],[{"Literal":{"Value":"'Georgia'"}}],[{"Literal":{"Value":"'Hong Kong'"}}],[{"Literal":{"Value":"'India'"}}],[{"Literal":{"Value":"'Indonesia'"}}],[{"Literal":{"Value":"'Iraq'"}}],[{"Literal":{"Value":"'Israel'"}}],[{"Literal":{"Value":"'Japan'"}}],[{"Literal":{"Value":"'Jordan'"}}],[{"Literal":{"Value":"'Kazakhstan'"}}],[{"Literal":{"Value":"'Kuwait'"}}],[{"Literal":{"Value":"'Kyrgyzstan'"}}],[{"Literal":{"Value":"'Lebanon'"}}],[{"Literal":{"Value":"'Malaysia'"}}],[{"Literal":{"Value":"'Maldives'"}}],[{"Literal":{"Value":"'Nepal'"}}],[{"Literal":{"Value":"'Oman'"}}],[{"Literal":{"Value":"'Pakistan'"}}],[{"Literal":{"Value":"'Philippines'"}}],[{"Literal":{"Value":"'Qatar'"}}],[{"Literal":{"Value":"'Russia'"}}],[{"Literal":{"Value":"'Singapore'"}}],[{"Literal":{"Value":"'South Korea'"}}],[{"Literal":{"Value":"'Sri Lanka'"}}],[{"Literal":{"Value":"'Syria'"}}],[{"Literal":{"Value":"'Taiwan'"}}],[{"Literal":{"Value":"'Tajikistan'"}}],[{"Literal":{"Value":"'Thailand'"}}],[{"Literal":{"Value":"'UAE'"}}],[{"Literal":{"Value":"'Uzbekistan'"}}],[{"Literal":{"Value":"'Vietnam'"}}],[{"Literal":{"Value":"'Yemen'"}}]]}}},{"DisplayName":"Europe","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"f"}},"Property":"Country"}}],"Values":[[{"Literal":{"Value":"'Albania'"}}],[{"Literal":{"Value":"'Andorra'"}}],[{"Literal":{"Value":"'Austria'"}}],[{"Literal":{"Value":"'Belarus'"}}],[{"Literal":{"Value":"'Belgium'"}}],[{"Literal":{"Value":"'Bosnia'"}}],[{"Literal":{"Value":"'Bulgaria'"}}],[{"Literal":{"Value":"'Croatia'"}}],[{"Literal":{"Value":"'Cyprus'"}}],[{"Literal":{"Value":"'Czech Republic'"}}],[{"Literal":{"Value":"'Denmark'"}}],[{"Literal":{"Value":"'Estonia'"}}],[{"Literal":{"Value":"'Finland'"}}],[{"Literal":{"Value":"'France'"}}],[{"Literal":{"Value":"'Germany'"}}],[{"Literal":{"Value":"'Greece'"}}],[{"Literal":{"Value":"'Hungary'"}}],[{"Literal":{"Value":"'Iceland'"}}],[{"Literal":{"Value":"'Ireland'"}}],[{"Literal":{"Value":"'Italy'"}}],[{"Literal":{"Value":"'Kosovo'"}}],[{"Literal":{"Value":"'Latvia'"}}],[{"Literal":{"Value":"'Liechtenstein'"}}],[{"Literal":{"Value":"'Lithuania'"}}],[{"Literal":{"Value":"'Luxembourg'"}}],[{"Literal":{"Value":"'Malta'"}}],[{"Literal":{"Value":"'Moldova'"}}],[{"Literal":{"Value":"'Monaco'"}}],[{"Literal":{"Value":"'Montenegro'"}}],[{"Literal":{"Value":"'Netherlands'"}}],[{"Literal":{"Value":"'North Macedonia'"}}],[{"Literal":{"Value":"'Norway'"}}],[{"Literal":{"Value":"'Poland'"}}],[{"Literal":{"Value":"'Portugal'"}}],[{"Literal":{"Value":"'Romania'"}}],[{"Literal":{"Value":"'San Marino'"}}],[{"Literal":{"Value":"'Serbia'"}}],[{"Literal":{"Value":"'Slovakia'"}}],[{"Literal":{"Value":"'Slovenia'"}}],[{"Literal":{"Value":"'Spain'"}}],[{"Literal":{"Value":"'Sweden'"}}],[{"Literal":{"Value":"'Switzerland'"}}],[{"Literal":{"Value":"'Turkiye'"}}],[{"Literal":{"Value":"'UK'"}}],[{"Literal":{"Value":"'Ukraine'"}}],[{"Literal":{"Value":"'Vatican City'"}}]]}}},{"DisplayName":"North America","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"f"}},"Property":"Country"}}],"Values":[[{"Literal":{"Value":"'Bahamas'"}}],[{"Literal":{"Value":"'Canada'"}}],[{"Literal":{"Value":"'Costa Rica'"}}],[{"Literal":{"Value":"'Jamaica'"}}],[{"Literal":{"Value":"'Mexico'"}}],[{"Literal":{"Value":"'Panama'"}}],[{"Literal":{"Value":"'Trinidad'"}}],[{"Literal":{"Value":"'USA'"}}]]}}},{"DisplayName":"Oceania","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"f"}},"Property":"Country"}}],"Values":[[{"Literal":{"Value":"'Australia'"}}],[{"Literal":{"Value":"'New Zealand'"}}]]}}},{"DisplayName":"South America","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"f"}},"Property":"Country"}}],"Values":[[{"Literal":{"Value":"'Argentina'"}}],[{"Literal":{"Value":"'Bolivia'"}}],[{"Literal":{"Value":"'Brazil'"}}],[{"Literal":{"Value":"'Chile'"}}],[{"Literal":{"Value":"'Colombia'"}}],[{"Literal":{"Value":"'Ecuador'"}}],[{"Literal":{"Value":"'Paraguay'"}}],[{"Literal":{"Value":"'Peru'"}}],[{"Literal":{"Value":"'Uruguay'"}}],[{"Literal":{"Value":"'Venezuela'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	column AgeCategory
+		dataType: string
+		lineageTag: c4587264-8952-4650-a699-62caa61e92a2
+		summarizeBy: none
+		sourceColumn: AgeCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_StudentsSocialMediaAddiction = m
+		mode: import
+		queryGroup: 'Social Media'
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Chakshu\Humber College\Class Notes\Semester 4\Communication & Visualization - BIA-5400-0LB\Group Project\Students Social Media Addiction.csv"),[Delimiter=",", Columns=10, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Replaced Value" = Table.ReplaceValue(#"Promoted Headers","Female","1",Replacer.ReplaceText,{"Gender"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","Male","2",Replacer.ReplaceText,{"Gender"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Replaced Value1",{{"Gender", "GenderID"}, {"Academic_Level", "Academic_Level_ID"}}),
+				    #"Replaced Value2" = Table.ReplaceValue(#"Renamed Columns","Undergraduate","3",Replacer.ReplaceText,{"Academic_Level_ID"}),
+				    #"Replaced Value3" = Table.ReplaceValue(#"Replaced Value2","Graduate","1",Replacer.ReplaceText,{"Academic_Level_ID"}),
+				    #"Replaced Value4" = Table.ReplaceValue(#"Replaced Value3","High School","2",Replacer.ReplaceText,{"Academic_Level_ID"}),
+				    #"Replaced Value5" = Table.ReplaceValue(#"Replaced Value4","Instagram","2",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value6" = Table.ReplaceValue(#"Replaced Value5","Twitter","8",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value7" = Table.ReplaceValue(#"Replaced Value6","TikTok","7",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value8" = Table.ReplaceValue(#"Replaced Value7","YouTube","12",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value9" = Table.ReplaceValue(#"Replaced Value8","Facebook","1",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value10" = Table.ReplaceValue(#"Replaced Value9","LinkedIn","5",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value11" = Table.ReplaceValue(#"Replaced Value10","Snapchat","6",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value12" = Table.ReplaceValue(#"Replaced Value11","LINE","4",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value13" = Table.ReplaceValue(#"Replaced Value12","KakaoTalk","3",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value14" = Table.ReplaceValue(#"Replaced Value13","VKontakte","9",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value15" = Table.ReplaceValue(#"Replaced Value14","WhatsApp","11",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Replaced Value16" = Table.ReplaceValue(#"Replaced Value15","WeChat","10",Replacer.ReplaceText,{"Most_Used_Platform"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Replaced Value16",{{"Affects_Academic_Performance", type text}}),
+				    #"Replaced Value17" = Table.ReplaceValue(#"Changed Type","true","2",Replacer.ReplaceText,{"Affects_Academic_Performance"}),
+				    #"Replaced Value18" = Table.ReplaceValue(#"Replaced Value17","false","1",Replacer.ReplaceText,{"Affects_Academic_Performance"}),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Replaced Value18",{{"Affects_Academic_Performance", "Affects_Academic_Performance_ID"}, {"Most_Used_Platform", "Most_Used_Platform_ID"}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Renamed Columns1",{{"GenderID", Int64.Type}, {"Academic_Level_ID", Int64.Type}, {"Most_Used_Platform_ID", Int64.Type}}),
+				    #"Replaced Value19" = Table.ReplaceValue(#"Changed Type1","No","1",Replacer.ReplaceText,{"Affects_Academic_Performance_ID"}),
+				    #"Replaced Value20" = Table.ReplaceValue(#"Replaced Value19","Yes","2",Replacer.ReplaceText,{"Affects_Academic_Performance_ID"}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Replaced Value20",{{"Affects_Academic_Performance_ID", Int64.Type}, {"Student_ID", Int64.Type}, {"Sleep_Hours_Per_Night", type number}, {"Mental_Health_Score", Int64.Type}, {"Avg_Daily_Usage_Hours", type number}, {"Age", Int64.Type}}),
+				    #"Added Conditional Column" = Table.AddColumn(#"Changed Type2", "AgeCategory", each if [Age] < 13 then "Child" else if [Age] <= 19 then "Teenager" else if [Age] <= 60 then "Adult" else "Older"),
+				    #"Changed Type3" = Table.TransformColumnTypes(#"Added Conditional Column",{{"AgeCategory", type text}})
+				in
+				    #"Changed Type3"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
